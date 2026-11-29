@@ -67,3 +67,12 @@ jobs:
           git add -A
           git commit -qm "Data $(date +%F)"
           git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" live
+      - name: Poslat upozornění na lepší nabídku (jen když jsou nastavené tajné klíče; chyba hodinový běh neshodí)
+        continue-on-error: true
+        env:
+          PUSH_KEY: ${{ secrets.PUSH_KEY }}
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
+        run: |
+          if [ -z "$PUSH_KEY" ] || [ -z "$VAPID_PRIVATE" ]; then echo "Upozornění nejsou nastavená, přeskakuji."; exit 0; fi
+          npm ci --prefix push --no-audit --no-fund
+          LIVE_DIR=out/v2 node push/send.mjs
