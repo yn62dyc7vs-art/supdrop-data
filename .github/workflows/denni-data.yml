@@ -72,6 +72,7 @@ jobs:
         env:
           PUSH_KEY: ${{ secrets.PUSH_KEY }}
           VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
+          VAPID_PUBLIC: BApF3vZHCGLYbH36k5P8XCAfuL1JVjzRqiq89PRfsKYbiSnA0Mm9HTneheNTZlxtmos46rrcZpk7QmYJHRvDT3k
         run: |
           if [ -z "$PUSH_KEY" ] || [ -z "$VAPID_PRIVATE" ]; then echo "Upozornění nejsou nastavená, přeskakuji."; exit 0; fi
           npm ci --prefix push --no-audit --no-fund

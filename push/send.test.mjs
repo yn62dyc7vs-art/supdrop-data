@@ -79,3 +79,10 @@ test('main bez tajných údajů nic nedělá a skončí s kódem 0', async () =>
   assert.equal(r.status, 0);
   assert.match(r.stdout, /přeskakuji/);
 });
+
+test('nesedící veřejný klíč: nic se neposílá', async () => {
+  const other = crypto.createECDH('prime256v1'); other.generateKeys();
+  const h = harness({ subs: [mkSub('s1', 'https://push.example/1')] });
+  const bad = { ...env, VAPID_PUBLIC: other.getPublicKey().toString('base64url') };
+  await assert.rejects(run({ env: bad, fetchImpl: async (u) => ({ ok: true, text: async () => '', json: async () => ({ subs: [], next: null }) }), webpush: { setVapidDetails() {}, sendNotification: async () => { throw new Error('nemělo se volat'); } }, makeEval: async () => ({ best: async () => ({}) }), now: NOON, log() {} }), /nepatří/);
+});

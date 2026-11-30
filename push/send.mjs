@@ -39,7 +39,10 @@ export async function run({ env, fetchImpl = fetch, webpush, makeEval = makeEval
     const r = await fetchImpl(`${site}/app/${f}`); if (!r.ok) throw new Error('soubor ' + f); return r.text();
   }));
   const evaluator = await makeEval({ evalJs, supDataJs, readFile: (p) => fs.readFile(`${live}/${p}`, 'utf8') });
-  webpush.setVapidDetails('mailto:info@supdrop.cz', vapidPublicFrom(env.VAPID_PRIVATE), env.VAPID_PRIVATE);
+  const pub = vapidPublicFrom(env.VAPID_PRIVATE);
+  // pojistka: soukromý klíč musí patřit k veřejnému klíči, který je v appce (VAPID_PUBLIC v workflow)
+  if (env.VAPID_PUBLIC && env.VAPID_PUBLIC !== pub) throw new Error('klíče VAPID k sobě nepatří, nic neposílám');
+  webpush.setVapidDetails('mailto:info@supdrop.cz', pub, env.VAPID_PRIVATE);
 
   const updates = [], dead = [];
   let from = '';
