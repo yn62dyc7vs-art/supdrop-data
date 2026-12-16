@@ -125,13 +125,15 @@ def shop_deadline(sh, now, deadline):
     return min(deadline, now + (sh.get('cjBudget') * 60 if sh.get('cjBudget') else SHOP_BUDGET))
 
 def keeps_old(path, out, whole):
-    """Nedočtený výsledek nesmí přepsat existující soubor, který má víc položek (jinak by zmizela část nabídky)."""
+    """Nedočtený výsledek nesmí přepsat existující soubor, který má víc položek (jinak by zmizela část nabídky).
+    Soubor starší než CJ_MAX_AGE ale hodinový běh nezobrazí, takže čerstvá (i neúplná) data ho nahradí."""
     if whole or not os.path.exists(path): return False
     try:
-        with gzip.open(path, 'rt', encoding='utf-8') as f: old = len(json.load(f).get('items') or [])
+        with gzip.open(path, 'rt', encoding='utf-8') as f: data = json.load(f)
+        if datetime.now(bc.TZ) - datetime.fromisoformat(data['at']) > bc.CJ_MAX_AGE: return False
     except Exception:
         return False
-    return old > len(out)
+    return len(data.get('items') or []) > len(out)
 
 def bands(items, n):
     """Rozdělí obchod na n cenových pásem se zhruba stejným počtem položek (podle předchozího souboru): [(od, do), …]."""

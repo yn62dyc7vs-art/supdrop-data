@@ -110,6 +110,10 @@ check('nedočtený menší nepřepíše větší', fc.keeps_old(big, [LEGO] * 2,
 check('nedočtený větší přepíše', fc.keeps_old(big, [LEGO] * 8, False), False)
 check('dočtený vždy přepíše', fc.keeps_old(big, [LEGO] * 2, True), False)
 check('bez souboru se uloží', fc.keeps_old(os.path.join(tmp, 'nic.json.gz'), [LEGO], False), False)
+# soubor starší než 36 h hodinový běh stejně nezobrazí – nesmí blokovat čerstvá data (Metalshop od 21. 11.)
+stale = os.path.join(tmp, 'stary.json.gz')
+fc.save(stale, {'shop': 'Metalshop.cz'}, [dict(LEGO, id=str(i)) for i in range(5)], 5, True, at='2026-01-01T12:00+01:00')
+check('zastaralý větší soubor se přepíše', fc.keeps_old(stale, [LEGO] * 4, False), False)
 # dělení velkého obchodu na cenová pásma
 many = [dict(LEGO, id=str(i), price=float(100 + i)) for i in range(2000)]          # ceny 100–2099
 bs = fc.bands(many, 2)
