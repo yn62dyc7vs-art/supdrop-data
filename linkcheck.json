@@ -1,0 +1,4863 @@
+{
+ "at": "2026-12-19T12:04+01:00",
+ "day": "2026-12-19",
+ "auto_off": {
+  "DronPro.cz": {
+   "od": "2026-12-18",
+   "proc": "5 z 5 obrázků nefunguje",
+   "urls": [
+    [
+     "https://dronpro.cz/cerny-polep-na-vrchni-cast-dronu-dji-mini-4-pro-rc-2?utm_campaign=Heureka&utm_content=Cerny+polep+na+vrchni+cast+dronu+DJI+Mini+4+Pro+%2B+RC+2+1DJ5361&utm_medium=product&utm_source=heureka.cz&utm_term=5780&var=5780",
+     "https://dronpro.cz/data/images/26133-cerny-polep-na-vrchni-cast-dronu-dji-mini-4-pro-rc-2.jpg"
+    ],
+    [
+     "https://dronpro.cz/stabilizator-na-telefon-insta360-flow-2-ai-tracker-bundle-sedy?utm_campaign=Heureka&utm_content=Stabilizator+na+telefon+Insta360+Flow+2+AI+Tracker+Bundle+-+sedy+INST911&utm_medium=product&utm_source=heureka.cz&utm_term=7831&var=7831",
+     "https://dronpro.cz/data/images/35030-insta360-flow-2-ai-tracker-bundle-seda-.jpg"
+    ],
+    [
+     "https://dronpro.cz/tripod-dji-osmo-1-6-m?utm_campaign=Heureka&utm_content=Tripod+DJI+Osmo+-+1%2C6+m+11180&utm_medium=product&utm_source=heureka.cz&utm_term=7874&var=7874",
+     "https://dronpro.cz/data/images/35258-dji-osmo-tripod-1.6m-.jpg"
+    ],
+    [
+     "https://dronpro.cz/luminiscencni-samolepka-na-dron-dji-flip-svetle-zelena?utm_campaign=Heureka&utm_content=Luminiscencni+samolepka+na+dron+DJI+Flip+%28svetle+zelena%29+1DJFL30&utm_medium=product&utm_source=heureka.cz&utm_term=7315&var=7315",
+     "https://dronpro.cz/data/images/32476-luminiscencni-samolepka-na-dron-dji-flip-svetle-zelena-.jpg"
+    ],
+    [
+     "https://dronpro.cz/pu-pouzdro-pro-akcni-kameru-dji-osmo-action-6-cerne?utm_campaign=Heureka&utm_content=PU+pouzdro+pro+akcni+kameru+DJI+Osmo+Action+6+-+cerne+1DJ8279&utm_medium=product&utm_source=heureka.cz&utm_term=8803&var=8803",
+     "https://dronpro.cz/data/images/38988-pu-pouzdro-pro-akcni-kameru-dji-osmo-action-6-cerne.jpeg"
+    ]
+   ]
+  }
+ },
+ "history": {
+  "CoolBoty": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Sachasport": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Kilpi": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "nelze",
+   "2026-12-07": "nelze",
+   "2026-12-08": "nelze",
+   "2026-12-09": "nelze",
+   "2026-12-10": "nelze",
+   "2026-12-11": "nelze",
+   "2026-12-12": "nelze",
+   "2026-12-13": "nelze",
+   "2026-12-14": "nelze",
+   "2026-12-16": "nelze",
+   "2026-12-17": "nelze",
+   "2026-12-18": "nelze",
+   "2026-12-19": "nelze"
+  },
+  "iStyle": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "XM.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Urbanmaster": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "JBL": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Sparkys": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "EMP": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "FYFT.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Fanda-NHL.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Hairplanet.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Shopcom.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Netestováno.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "TrailStore.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Sluchátka-náušníky.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Bagmaster.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Obujtese.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Eleven-sportswear.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Honzovy-longboardy.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Jabkolevně.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "iPhoneMarket.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "DronPro.cz": {
+   "2026-12-05": "špatný",
+   "2026-12-06": "špatný",
+   "2026-12-07": "špatný",
+   "2026-12-08": "špatný",
+   "2026-12-09": "špatný",
+   "2026-12-10": "špatný",
+   "2026-12-11": "špatný",
+   "2026-12-12": "špatný",
+   "2026-12-13": "špatný",
+   "2026-12-14": "špatný",
+   "2026-12-16": "špatný",
+   "2026-12-17": "špatný",
+   "2026-12-18": "špatný",
+   "2026-12-19": "špatný"
+  },
+  "Počítače24.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Smarty.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "KKboty.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Sportby.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Sport365.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "GymBeam.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "eyerim.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Carneo.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "nelze",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Electronic-star.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Klarstein.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "TonerPartner.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Eppi.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Legenio.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Knihy.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "BeautyOnline.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Najáda.games": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "špatný",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "TLAMAgames.com": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Drátek.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "OutdoorMarket.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "OK-Hračky.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "C-store.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "nelze",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "nelze"
+  },
+  "Pompo.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "KrásnéVůně.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Kocosbeauty.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "nelze",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Spartoo.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "MinisterstvoHraček.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "nelze",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "nelze",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Kabea.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Meatfly.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Vivantis.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Answear.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "eObuv.cz": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Myprotein": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Husky": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "Metalshop.cz": {
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  },
+  "8a.cz": {
+   "2026-12-05": "nelze",
+   "2026-12-06": "nelze",
+   "2026-12-07": "nelze",
+   "2026-12-08": "nelze",
+   "2026-12-09": "nelze",
+   "2026-12-10": "nelze",
+   "2026-12-11": "nelze",
+   "2026-12-12": "nelze",
+   "2026-12-13": "nelze",
+   "2026-12-14": "nelze",
+   "2026-12-16": "nelze",
+   "2026-12-17": "nelze",
+   "2026-12-18": "nelze",
+   "2026-12-19": "nelze"
+  },
+  "Allegro": {
+   "2026-12-05": "ok",
+   "2026-12-06": "ok",
+   "2026-12-07": "ok",
+   "2026-12-08": "ok",
+   "2026-12-09": "ok",
+   "2026-12-10": "ok",
+   "2026-12-11": "ok",
+   "2026-12-12": "ok",
+   "2026-12-13": "ok",
+   "2026-12-14": "ok",
+   "2026-12-16": "ok",
+   "2026-12-17": "ok",
+   "2026-12-18": "ok",
+   "2026-12-19": "ok"
+  }
+ },
+ "last": {
+  "CoolBoty": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.coolboty.cz/lonka-ponozky-vesele-panske-depate-ii-s-originalnimi-hudba-obrazky-3pary/33395CI120225",
+     "img_url": "https://www.coolboty.cz/images/thumbs/0271290_lonka-ponozky-vesele-panske-depate-ii-s-originalnimi-hudba-obrazky-3pary.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.coolboty.cz/tamaris-1-23724-42-727-damske-tenisky-olivove/27385CI105901",
+     "img_url": "https://www.coolboty.cz/images/thumbs/0193770_tamaris-1-23724-42-727-damske-tenisky-olivove.jpeg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.coolboty.cz/jacalu-a2826z41-panske-zimni-kotnikove-boty-khaki/22180CI87085",
+     "img_url": "https://www.coolboty.cz/images/thumbs/0170697_jacalu-a2826z41-panske-zimni-kotnikove-boty-khaki.jpeg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.coolboty.cz/vm-footwear-lusaka-4445-60-polobotky-cerne/17281CI70173",
+     "img_url": "https://www.coolboty.cz/images/thumbs/0130743_vm-footwear-lusaka-4445-60-polobotky-cerne.jpeg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.coolboty.cz/travelite-barbara-stepp-cosmetic-bag-black-4-l",
+     "img_url": "https://www.coolboty.cz/images/thumbs/0226497_travelite-barbara-stepp-cosmetic-bag-black-4-l.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Sachasport": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.sachasport.cz/skialpovy-batoh-dynafit-speed-24-black-out-26-27/?variantId=178499",
+     "img_url": "https://www.sachasport.cz/user/shop/orig/85592_pansky-skialpovy-batoh-dynafit-speed-24--cerna.jpg?6ab23a9c",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sachasport.cz/bezecka-vesta-dynafit-ultra-12-ultra-black-out-2026/?variantId=198028",
+     "img_url": "https://www.sachasport.cz/user/shop/orig/98344-1_bezecka-vesta-dynafit-ultra-12--cerna.jpg?6ab23a1a",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sachasport.cz/rukavice-specialized-bg-sport-gel-lf-black/?variantId=69107",
+     "img_url": "https://www.sachasport.cz/user/shop/orig/59723_panske-dlouhoprste-cyklisticke-rukavice-specialized-body-geometry-sport-gel--cerna.jpg?6ab23a95",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sachasport.cz/bunda-dynafit-alpine-wind-w-magenta-2026/?variantId=175856",
+     "img_url": "https://www.sachasport.cz/user/shop/orig/85001_damska-bunda-dynafit-alpine-wind--seda-ruzova.jpg?6ab23a2e",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sachasport.cz/kalhoty-dynafit-blacklight-dst-w-black-out-26-27/?variantId=175049",
+     "img_url": "https://www.sachasport.cz/user/shop/orig/84731_damske-kalhoty-dynafit-blacklight-dynastretch--cerna.jpg?6ab23a57",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Kilpi": {
+   "stav": "nelze",
+   "proc": "web nejde z kontroly ověřit (ochrana proti robotům)",
+   "vzorky": [
+    {
+     "url": "https://www.kilpi.cz/cs/era-m/3887/87709",
+     "img_url": "https://www.kilpi.cz/i/md/files/products/RM0403KIRED_ERA-M_01.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "nelze",
+      "403"
+     ]
+    },
+    {
+     "url": "https://www.kilpi.cz/cs/karang-m/6195/42049",
+     "img_url": "https://www.kilpi.cz/i/md/files/products/NM0063KIBLK_KARANG-M_01.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "nelze",
+      "403"
+     ]
+    },
+    {
+     "url": "https://www.kilpi.cz/cs/team-raincoat-u/17807/112992",
+     "img_url": "https://www.kilpi.cz/i/md/files/products/ZU0105KIBLK_TEAM_RAINCOAT-U_01.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "nelze",
+      "403"
+     ]
+    },
+    {
+     "url": "https://www.kilpi.cz/cs/gabone-w/9017/101605",
+     "img_url": "https://www.kilpi.cz/i/md/files/products/UL0425KIBLK_GABONE-W_01.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "nelze",
+      "403"
+     ]
+    },
+    {
+     "url": "https://www.kilpi.cz/cs/bare-high-wp-u/17162/107100",
+     "img_url": "https://www.kilpi.cz/i/md/files/products/WU0954KIBRN_BARE_HIGH_WP-U_01.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "nelze",
+      "403"
+     ]
+    }
+   ]
+  },
+  "iStyle": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://istyle.cz/products/sklo-na-fotoaparat-pro-iphone-17-max-pro-spigen-glass-tr-ez-fit-optik-pro-xl-modre?variant=52676437311752&utm_source=heureka.cz&utm_medium=product&utm_campaign=Heureka",
+     "img_url": "https://cdn.shopify.com/s/files/1/0780/2113/2322/files/a969681b-237b-4a7b-8e3d-e64e4dc9b435_V.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://istyle.cz/products/macbook-air-13-m5-10cpu-10gpu-16gb-1tb-temne-inkoustovy-mdhf4cz-a?variant=53423495020808&utm_source=heureka.cz&utm_medium=product&utm_campaign=Heureka",
+     "img_url": "https://cdn.shopify.com/s/files/1/0780/2113/2322/files/MacBook_Air_13-in_M5_Midnight_PDP_Image_Position_1__cs-CZ.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://istyle.cz/products/usb-c-to-usb-adapter-mw5l3zm-a?variant=51085178208520&utm_source=heureka.cz&utm_medium=product&utm_campaign=Heureka",
+     "img_url": "https://cdn.shopify.com/s/files/1/0780/2113/2322/files/MJ1M2.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://istyle.cz/products/obal-pro-airpods-pro-2-gen-nomad-leather-case-kozeny-k-nm01999485?variant=51252463436040&utm_source=heureka.cz&utm_medium=product&utm_campaign=Heureka",
+     "img_url": "https://cdn.shopify.com/s/files/1/0780/2113/2322/files/ee524fef-4b9f-444b-ad04-20668265c43a_v_t.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://istyle.cz/products/kryt-pro-iphone-17-pro-18-pro-epico-hero-mag-qi2-magsafe-transparentni?variant=58719270043912&utm_source=heureka.cz&utm_medium=product&utm_campaign=Heureka",
+     "img_url": "https://cdn.shopify.com/s/files/1/0780/2113/2322/files/96410101000004-1_dec997cb-bb6b-4b41-9c40-a7c17e149b9d.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "XM.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://xm.cz/tactical-glass-shield-2-5d-sklo-pro-samsung-galaxy-a04s-clear_z25186/",
+     "img_url": "https://xm.cz/data/tmp/102/3/103063_102.jpg?1686006081_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://xm.cz/tactical-glass-impact-armour-sklo-pro-apple-iphone-11-pro-max-xs-max_z56655/",
+     "img_url": "https://xm.cz/data/tmp/102/3/186573_102.jpg?1698558212_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://xm.cz/swissten-power-line-power-bank-10000-mah-20w-power-delivery-black_z46403/",
+     "img_url": "https://xm.cz/data/tmp/102/6/148956_102.jpg?1688394439_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://xm.cz/jbl-tune-buds2-ghost-edition_z151179/?id_variation=115745",
+     "img_url": "https://xm.cz/data/tmp/102/9/369589_102.jpg?1795069063_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://xm.cz/karl-lagerfeld-magsafe-kompatibilni-kryt-liquid-silicone-karl-and-choupette-pro-iphone-14-pro-max-pi_z51960/",
+     "img_url": "https://xm.cz/data/tmp/102/6/170316_102.jpg?1693402806_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Urbanmaster": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://urbanmaster.cz/produkty/damsky-mestsky-batoh-tromso-kapten-son/?attribute_pa_barva=all-black",
+     "img_url": "https://urbanmaster.cz/wp-content/uploads/2023/08/Kapten-and-Son-Tromso.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://urbanmaster.cz/produkty/batoh-s-klopou-a-preskami-universal-milinal/?attribute_pa_barva=cerna",
+     "img_url": "https://urbanmaster.cz/wp-content/uploads/2024/08/Milinal-Universal-17.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://urbanmaster.cz/produkty/rolovaci-batoh-johnny-urban-allen-medium-reflective/",
+     "img_url": "https://urbanmaster.cz/wp-content/uploads/2022/10/Allen-reflective-01.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://urbanmaster.cz/produkty/kozena-vintage-penezenka-handy-max-alaskan-maker/?attribute_pa_barva=fjord",
+     "img_url": "https://urbanmaster.cz/wp-content/uploads/2025/06/Alaskan-Maker-Handy-Max.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://urbanmaster.cz/produkty/bederni-popruh-taylor-johnny-urban/?attribute_pa_barva=bezova",
+     "img_url": "https://urbanmaster.cz/wp-content/uploads/2023/10/Johnny-Urban-Travel-Taylor-Sand-1.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "JBL": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.jbl.cz/jbl-spinner-bt-2",
+     "img_url": "https://www.edsi.sk/api/v1/image?query=product/80/14/86/85/2/240108121517-jbl-spinner-bt-gold.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.jbl.cz/infinity-reference-3004a-cz",
+     "img_url": "https://www.edsi.sk/api/v1/image?query=product/80/14/86/97/5/240418153936-infinity-reference-3004a.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.jbl.cz/jbl-stage2-9634",
+     "img_url": "https://www.edsi.sk/api/v1/image?query=product/20/44/42/28144.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.jbl.cz/jbl-club-602ctp-2",
+     "img_url": "https://www.edsi.sk/api/v1/image?query=product/20/46/51/29630.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.jbl.cz/jbl-stage1-42f",
+     "img_url": "https://www.edsi.sk/api/v1/image?query=product/80/14/87/40/8/250630114703-jbl-stage1-42f.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "8a.cz": {
+   "stav": "nelze",
+   "proc": "web nejde z kontroly ověřit (ochrana proti robotům)",
+   "vzorky": [
+    {
+     "url": "https://8a.cz/damske-trailove-boty-dynafit-traverse-marine-blue-blueberry",
+     "img_url": "https://8a.cz/media/catalog/product/_/D/_Dynafit_Traverse___marine_blue_blueberry_4053866548205__a_030f.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "nelze",
+      "403"
+     ]
+    },
+    {
+     "url": "https://8a.cz/damsky-svetr-royal-robbins-westlands-fairisle-crew-chalk-htr-monarch-pt",
+     "img_url": "https://8a.cz/media/catalog/product/s/w/sweter-damski-royal-robbins-westlands-fairisle-crew-chalk-htr-monarch-pt-1758025750.webp@jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "nelze",
+      "403"
+     ]
+    },
+    {
+     "url": "https://8a.cz/fleecova-bunda-mammut-innominata-ml-jacket-black",
+     "img_url": "https://8a.cz/media/catalog/product/_/M/_Mammut_Innominata_ML_Jacket___black_7619876111883a_65cb.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "nelze",
+      "403"
+     ]
+    },
+    {
+     "url": "https://8a.cz/rukavice-black-diamond-heavyweight-screentap-liners-black",
+     "img_url": "https://8a.cz/media/catalog/product/r/e/rekawiczki-black-diamond-heavyweight-screentap-liners-black-1788584488.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "nelze",
+      "403"
+     ]
+    },
+    {
+     "url": "https://8a.cz/damske-tricko-patagonia-cap-cool-trail-shirt-stratapeaks-cover-green",
+     "img_url": "https://8a.cz/media/catalog/product/k/o/koszulka-damska-patagonia-cap-cool-trail-shirt-stratapeaks-cover-green-1789017320.webp@jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "nelze",
+      "403"
+     ]
+    }
+   ]
+  },
+  "Sparkys": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.sparkys.cz/clementoni-puzzle-1000-panorama-one-piece/?utm_campaign=heureka_cpc&utm_id=heureka_cpc&utm_medium=cpc&utm_source=heureka",
+     "img_url": "https://www.sparkys.cz/data/cache/thumb_600-600-12-0/products/10367371/1a5fe61feb1eb2a10d4bd2ea4734fef9/33C37075_1.jpg?s=b8e3f5409b2be358766f381e116a9685",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sparkys.cz/party-doplnky-cerny-pavouk/?utm_campaign=heureka_cpc&utm_id=heureka_cpc&utm_medium=cpc&utm_source=heureka",
+     "img_url": "https://www.sparkys.cz/data/cache/thumb_600-600-12-0/products/20454332/e45efe12b563e87708bd1c662cfa5c3a/40AI-AR9991NC_1.jpg?s=dae10648ddfb72f358c4876d56c8cd09",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sparkys.cz/my-little-pony-kristalove-dobrodruzstvi-sunny-starscout/?utm_campaign=heureka_cpc&utm_id=heureka_cpc&utm_medium=cpc&utm_source=heureka",
+     "img_url": "https://www.sparkys.cz/data/cache/thumb_600-600-12-0/products/3920292/47dee78247fc92434bf0c52faecf90f4/83H-F2454_1.jpg?s=a81f228da82701e5bcd66c972d23b70e",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sparkys.cz/domino-989221/?utm_campaign=heureka_cpc&utm_id=heureka_cpc&utm_medium=cpc&utm_source=heureka",
+     "img_url": "https://www.sparkys.cz/data/cache/thumb_600-600-12-0/products/647477/0fc91348765cc75975959d2afb72452e/15MA-ST005_1.jpg?s=67f47bcac4bd410c5aa3c6be0c8cb6db",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sparkys.cz/drevene-puzzle-jednorozec/?utm_campaign=heureka_cpc&utm_id=heureka_cpc&utm_medium=cpc&utm_source=heureka",
+     "img_url": "https://www.sparkys.cz/data/cache/thumb_600-600-12-0/products/20059868/cc3bc003e3cc3a8938ba851b62ff04f3/46OR-ORT36298_1.jpg?s=c9c9ae8fd637b19e2c7970cbc9e32680",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "EMP": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.emp-shop.cz/p/Boty-na-šněrování/574140.html",
+     "img_url": "https://images.datadepo.cz/742/p/j/x86jfmwbpp7azga/c4cda8ce349029bf21d41118fc17d964.jpg?fe0df50cfcd5e6f987ef8620109453e3",
+     "page": [
+      "chyba",
+      "UnicodeEncodeError"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.emp-shop.cz/p/Glow-Logo/599766L.html/",
+     "img_url": "https://images.datadepo.cz/742/l/x/0vqxgxswa2jgl1l/049c1a944cb119f6da37aa172b164fb9.jpg?4a98ad0c66cf554514f8bab447aa4987",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.emp-shop.cz/p/Eevee---Cosplay/472491.html",
+     "img_url": "https://images.datadepo.cz/742/a/i/i7zh77xggfhgba9/0f104c14b6b52be2392d38d25aabe084.jpg?52be3afa4060da94204659e23f0f852b",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.emp-shop.cz/p/Ragwear/575923.html",
+     "img_url": "https://images.datadepo.cz/742/2/x/xj8h6kp4br6x312/37eafb6ac1fbc4a1c049a969308639f2.jpg?cded37db244ffe8dbaf7e44f14bac5ff",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.emp-shop.cz/p/Kyson-/598939.html",
+     "img_url": "https://images.datadepo.cz/742/r/m/ons40s6imvodrb7/ea77f1309dddd14667c878df8e65344e.jpg?42298a96ede6f503993cf7b4eb268951",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "FYFT.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.fyft.cz/special-transport-cloth-case-ak/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.fyft.cz/user/shop/orig/74350_case1.jpg?6825d990",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.fyft.cz/lord-of-the-rings-karty-theory11/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.fyft.cz/user/shop/orig/63109-4_karty2.jpg?6601a609",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.fyft.cz/sada-na-badminton--schildkrot-sada-pro-dva-dospele-hrace/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.fyft.cz/user/shop/orig/13790_schildkroet-badminton-set-1-pc-465856-en.jpg?65613628",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.fyft.cz/copag-elite-bridge-double-deck-jumbo-index-burgundy-green/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.fyft.cz/user/shop/orig/95263_46ec59f7-16ce-4f51-822f-239d1ddeb542.png?6af6eb78",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.fyft.cz/star-wars-unlimited-twilight-of-the-republic-booster-box-ffg/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.fyft.cz/user/shop/orig/69667_boxsw.jpg?6720ac73",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Fanda-NHL.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.fanda-nhl.cz/panska-ksiltovka-cleveland-cavaliers-nba-team-ground-2-0-snapback/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.fanda-nhl.cz/user/shop/orig/175262-3_1-duvera-zakazniku-fanda-nhl.jpg?6ad8279e",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.fanda-nhl.cz/panska-mikina-atlanta-braves-mlb-city-connect-2-hit-club-crew/?variantId=455411",
+     "img_url": "https://cdn.myshoptet.com/usr/www.fanda-nhl.cz/user/shop/orig/150572_panska-mikina-atlanta-braves-mlb-city-connect-2-hit-club-crew.jpg?6a9ef980",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.fanda-nhl.cz/panske-tricko-new-york-rangers-primary-logo-graphic-t-shirt/?variantId=308037",
+     "img_url": "https://cdn.myshoptet.com/usr/www.fanda-nhl.cz/user/shop/orig/102504_panske-tricko-new-york-rangers-nhl-primary-logo-graphic-t-shirt.jpg?68e50f3d",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.fanda-nhl.cz/detske-teplaky-winnipeg-jets--team-colored-printed-pant/?variantId=403799",
+     "img_url": "https://cdn.myshoptet.com/usr/www.fanda-nhl.cz/user/shop/orig/125363_detske-pyzamove-kalhoty-winnipeg-jets-nhl-team-colored-printed-pant.jpg?6a8ec8c2",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.fanda-nhl.cz/panske-tricko-new-york-yankees-mlb-us-nyy-edit/?variantId=424440",
+     "img_url": "https://cdn.myshoptet.com/usr/www.fanda-nhl.cz/user/shop/orig/137016-1_panske-tricko-new-york-yankees-mlb-us-nyy-edit.png?6a675b37",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Hairplanet.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.hairplanet.cz/p/babyliss-pro-babcb4e-52-mm",
+     "img_url": "https://skvelynakup.s24.cdn-upgates.com/x/x62e080b369e7d.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.hairplanet.cz/p/babyliss-pro-babcb3e-42-mm",
+     "img_url": "https://skvelynakup.s24.cdn-upgates.com/p/p64f999e24f564-cb3.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.hairplanet.cz/p/redken-acidic-bonding-concentrate-posilujici-sampon-pro-slabe-vlasy-500-ml",
+     "img_url": "https://skvelynakup.s24.cdn-upgates.com/q/q668bcc61398a9-abc-sh500.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.hairplanet.cz/p/kerastase-bain-hydra-glaze-hydratacne-rozjasnujici-sampon-proti-krepovateni-vlasu-250-ml",
+     "img_url": "https://skvelynakup.s24.cdn-upgates.com/r/r67d09c6de6d0a-3474637283384-1.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.hairplanet.cz/p/redken-extreme-length-osetrujuci-kondicioner-pre-dlhe-vlasy-300-ml",
+     "img_url": "https://skvelynakup.s24.cdn-upgates.com/i/i68e4c939db459-3474636920280-en-1.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Shopcom.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.shopcom.cz/akasa-90-usb-3-1-gen-2-type-c-na-type-c-2-ks-ak-cbub63-kt02-d313756?g=PPL_PARCELSHOP?utm_source=heurekacz",
+     "img_url": "https://www.shopcom.cz/pic/web2/product/detail/kat-20904824758.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.shopcom.cz/jabra-speak2-75-uc-link-380c-2775-429-d306180?g=PPL_PARCELSHOP?utm_source=heurekacz",
+     "img_url": "https://www.shopcom.cz/pic/web2/product/detail/kat-216822372103.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.shopcom.cz/tp-link-re700x-ax3000-wifi6-range-extender-re700x-d287692?g=PPL_PARCELSHOP?utm_source=heurekacz",
+     "img_url": "https://www.shopcom.cz/pic/web2/product/detail/kat-5172122937.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.shopcom.cz/mezzo-book-case-for-samsung-a35-5g-dreamcatcher-peach-fuzz-600407-d330949?g=PPL_PARCELSHOP?utm_source=heurekacz",
+     "img_url": "https://www.shopcom.cz/pic/web2/product/detail/p-600407.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.shopcom.cz/tycovy-vysavac-2v1-bosch-bbhf214g-serie-2-readyy-y-d356061?g=PPL_PARCELSHOP?utm_source=heurekacz",
+     "img_url": "https://www.shopcom.cz/pic/web2/product/detail/4242005183128.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Netestováno.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.netestovano.cz/100--prirodni-deo-roll-on-vetiver-citrus-75ml-salt-of-the-earth/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.netestovano.cz/user/shop/orig/5303_75ml-refillable-roll-on-vetiver-citrus-front.jpg?6901d86f",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.netestovano.cz/hd-smoothing-primer-30ml-bellapierre/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.netestovano.cz/user/shop/orig/9991_hdsp002.jpg?6925a4f6",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.netestovano.cz/suchy-sampon-soothing-dry-shampoo-250ml-maria-nila/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.netestovano.cz/user/shop/orig/6717_maria-nila-soothing-dry-shampoo.jpg?6901d86f",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.netestovano.cz/aloe-vera-organicka-stava/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.netestovano.cz/user/shop/orig/3149_aloe-vera-organicka-stava-1-1024x768.jpg?6901d86f",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.netestovano.cz/top-coat-11-ml/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.netestovano.cz/user/shop/orig/7927_snimek-obrazovky-2024-09-01-175104.png?6901d86f",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "TrailStore.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.trailstore.cz/sportovni-ponozky/ponozky-force-edge--modro-zelene/?variantId=54526",
+     "img_url": "https://cdn.myshoptet.com/usr/www.trailstore.cz/user/shop/orig/30907-3_ponozky-force-edge-modro-zelene-s-m-36-41-img-90085797-hlavni-fd-3.jpg?6ad97bd7",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.trailstore.cz/natur-aroma-airspray/natur-aroma-airspray-levandule-50ml/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.trailstore.cz/user/shop/orig/360_levandule--1.jpg?6363d4d9",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.trailstore.cz/letni-rukavice/rukavice-f-mtb-spid--letni-bez-zapinani--bile/?variantId=13013",
+     "img_url": "https://cdn.myshoptet.com/usr/www.trailstore.cz/user/shop/orig/5135_rukavice-f-mtb-spid-letni-bez-zapinani-bile-l-img-905697-hlavni-fd-3.jpg?6ad97bcb",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.trailstore.cz/letni-rukavice/cyklisticke-rukavice-r2-ombra-atr57f-damske/?variantId=59488",
+     "img_url": "https://cdn.myshoptet.com/usr/www.trailstore.cz/user/shop/orig/34669-2_atr57f.jpg?6ad97bd1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.trailstore.cz/bryle/sportovni-slunecni-bryle-r2-impulse--at028m/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.trailstore.cz/user/shop/orig/38678_at028m.jpg?6acfc445",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Sluchátka-náušníky.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.sluchatka-nausniky.cz/sluchatka-nausniky.cz/174506-hlavovy-most-pro-sluchatka-kingston-hyperx-cloud-flight-a-flight-s-cerny-kozeny.html",
+     "img_url": "https://www.sluchatka-nausniky.cz/photos/produkty/f/174/174506.jpg?m=1687261679",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sluchatka-nausniky.cz/sluchatka-nausniky.cz/173853-kryty-na-sluchatka-apple-airpods-max-vzorovane-silikonove-2.html",
+     "img_url": "https://www.sluchatka-nausniky.cz/photos/produkty/f/173/173853.jpg?m=1687261313",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sluchatka-nausniky.cz/sluchatka-nausniky.cz/174122-nahradni-nausniky-pro-sluchatka-bose-700-a-nc700-cerne-silikonove.html",
+     "img_url": "https://www.sluchatka-nausniky.cz/photos/produkty/f/174/174122.jpg?m=1687261564",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sluchatka-nausniky.cz/sluchatka-nausniky.cz/174229-hlavovy-most-na-sluchatka-edifier-hecate-g4-zeleny-kozeny.html",
+     "img_url": "https://www.sluchatka-nausniky.cz/photos/produkty/f/174/174229.jpg?m=1687261593",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sluchatka-nausniky.cz/sluchatka-nausniky.cz/174103-hlavovy-most-na-sluchatka-beyerdynamic-dt-770-pro-880-pro-990-pro-dt-531-690-811-911-931-860-440-660-cerny-kozeny.html",
+     "img_url": "https://www.sluchatka-nausniky.cz/photos/produkty/f/174/174103.jpg?m=1704263604",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Bagmaster.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.bagmaster.cz/studentsky-batoh-energy-22-a.html",
+     "img_url": "https://www.bagmaster.cz/files/products_images/xlarge/e/Energy_22A_01_1.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.bagmaster.cz/studentsky-batoh-digital-23-a-cerno-bily.html",
+     "img_url": "https://www.bagmaster.cz/files/products_images/xlarge/d/DIGITAL_23_A_01.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.bagmaster.cz/studentsky-batoh-lincoln-26-a-cerno-bily.html",
+     "img_url": "https://www.bagmaster.cz/files/products_images/xlarge/l/LINCOLN_26_A_01.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.bagmaster.cz/studentsky-batoh-nomad-25-a-cerno-bily.html",
+     "img_url": "https://www.bagmaster.cz/files/products_images/xlarge/n/NOMAD_25_A_1.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.bagmaster.cz/studentsky-batoh-digital-24-b-cerny.html",
+     "img_url": "https://www.bagmaster.cz/files/products_images/xlarge/d/DIGITAL_24_B_01_%281%29.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Obujtese.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.obujtese.cz/damske-polobotky-klop-125-azr3022-bila/?variantId=322525",
+     "img_url": "https://cdn.myshoptet.com/usr/www.obujtese.cz/user/shop/orig/65182_damske-polobotky-klop-125-azr3022-bila.jpg?69cb9047",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.obujtese.cz/panske-kotnikove-boty-josef-seibel-21951-pl86351-hneda/?variantId=266642",
+     "img_url": "https://cdn.myshoptet.com/usr/www.obujtese.cz/user/shop/orig/53714-5_53714-5-53714-5-53714-5-panske-kotnikove-boty-josef-seibel-21951-pl86351-hneda.jpg?6adf65ae",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.obujtese.cz/damska-kabelka-pepe-moll-261154-bila/?variantId=333501",
+     "img_url": "https://cdn.myshoptet.com/usr/www.obujtese.cz/user/shop/orig/67578-3_pepe-moll-damska-kabelka-261154-off-15017388062100-photoroom.jpg?6aec7cd5",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.obujtese.cz/panske-polobotky-bugatti-313-a3s05-3000-6300-hneda/?variantId=348520",
+     "img_url": "https://cdn.myshoptet.com/usr/www.obujtese.cz/user/shop/orig/70741-1_panske-polobotky-bugatti-313-a3s05-3000-6300-hneda.jpg?6aeb0836",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.obujtese.cz/damske-tenisky-hogl-103610-0200-bila/?variantId=238380",
+     "img_url": "https://cdn.myshoptet.com/usr/www.obujtese.cz/user/shop/orig/47208-3_47208-photoroom.jpg?67b86ea9",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Eleven-sportswear.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.eleven-sportswear.cz/damske-tricko-eleven-annika-czechia/?variantId=13191",
+     "img_url": "https://cdn.myshoptet.com/usr/www.eleven-sportswear.cz/user/shop/orig/4662_damske-tricko-eleven-annika-czechia.jpg?682c87d2",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.eleven-sportswear.cz/damska-sportovni-sukne-eleven-mia-euphoria-blue/?variantId=12771",
+     "img_url": "https://cdn.myshoptet.com/usr/www.eleven-sportswear.cz/user/shop/orig/4566_hi1a6986.jpg?67e55c36",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.eleven-sportswear.cz/pletena-cepice-eleven-mad-blue-white/?variantId=3203",
+     "img_url": "https://cdn.myshoptet.com/usr/www.eleven-sportswear.cz/user/shop/orig/1439_pletena-cepice-eleven-mad-blue-white.jpg?64f6d928",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.eleven-sportswear.cz/toaletni-taska-eleven-neo-blue/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.eleven-sportswear.cz/user/shop/orig/3047-1_toaletni-taska-eleven-neo-blue.jpg?6557f6c1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.eleven-sportswear.cz/sportovni-celenka-eleven-dolomiti-tripeak-navy/?variantId=11745",
+     "img_url": "https://cdn.myshoptet.com/usr/www.eleven-sportswear.cz/user/shop/orig/4161-2_sportovni-celenka-na-beh-eleven-dolomiti-tripeak-navy.jpg?6763eea6",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Honzovy-longboardy.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.honzovy-longboardy.cz/enuff-pyro-v2-7-75-blue-skateboard/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.honzovy-longboardy.cz/user/shop/orig/40040-3_enuff-pyro-v2-blue.jpg?6ad5f415",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.honzovy-longboardy.cz/sfr-detska-sada-chranicu-youth-ramp-triple-pad-set-black-pink/?variantId=142855",
+     "img_url": "https://cdn.myshoptet.com/usr/www.honzovy-longboardy.cz/user/shop/orig/44261_sfr-detska-sada-chranicu-youth-ramp-triple-pad-set-blackpink.jpg?6adb61c3",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.honzovy-longboardy.cz/breezy-rollers-blast-led-white-multicolour-boty-s-koleckem/?variantId=341192",
+     "img_url": "https://cdn.myshoptet.com/usr/www.honzovy-longboardy.cz/user/shop/orig/1365434_breezy-rollers-blast-led-white-multicolour-boty-s-koleckem.png?6a22d0af",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.honzovy-longboardy.cz/divine-nyx-m-neochrome-freestyle-kolobezka/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.honzovy-longboardy.cz/user/shop/orig/1144284_divine-nyx-neochrome.jpg?6a22d1d1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.honzovy-longboardy.cz/slamm-logo-helmet-helma-samolepky/?variantId=142042",
+     "img_url": "https://cdn.myshoptet.com/usr/www.honzovy-longboardy.cz/user/shop/orig/44810_slamm-logo-helmet-helma-samolepky-black.jpg?6adb50a5",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Jabkolevně.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.jabkolevne.cz/ochranna-skla-na-iphone-16e/ochranne-3d-privacy-sklo-na-iphone-16e/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.jabkolevne.cz/user/shop/orig/26231_hpby2.jpg?69cd71b0",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.jabkolevne.cz/mobilni-prislusenstvi/vlastni-design-na-cerny-kryt-na-iphone-14-pro-max/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.jabkolevne.cz/user/shop/orig/28801-2_28801-2-14-pro-max.jpg?6b0832d4",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.jabkolevne.cz/nabijecky-pro-mobilni-telefony/napajeci-adapter-usb-a-5w/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.jabkolevne.cz/user/shop/orig/211_napajeci-adapter-usb-a-5w.jpg?69cd71b0",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.jabkolevne.cz/kryty-na-mobilni-telefony-apple/transparentni-magsafe-kryt-na-iphone-17/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.jabkolevne.cz/user/shop/orig/25153_pp930b2000.jpg?69cd71b0",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.jabkolevne.cz/kryty-na-iphone-16/transparentni-kryt-na-iphone-16/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.jabkolevne.cz/user/shop/orig/18722_5909-7-iphone12.png?69cd71b0",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "iPhoneMarket.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.iphonemarket.cz/premium-3d-sklo-iphone-14-do-the-best/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.iphonemarket.cz/user/shop/orig/6289_screenshot-2024-05-15-at-14-33-39.png?6a7f0d4f",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.iphonemarket.cz/jelly-case-roar-pro-iphone-7-8-se2020-navy-blue/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.iphonemarket.cz/user/shop/orig/1659-1_jelly-1.png?6a7f0d37",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.iphonemarket.cz/tvrzene-sklo-pro-fotoaparat-iphone-13pro/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.iphonemarket.cz/user/shop/orig/4555_3107ecd3dd31335293f78cb8a09b6799.jpg?6a7f0d41",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.iphonemarket.cz/tvrzene-sklo-pro-fotoaparat-iphone-15-15-plus/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.iphonemarket.cz/user/shop/orig/5453_3107ecd3dd31335293f78cb8a09b6799.jpg?6a7f0d47",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.iphonemarket.cz/pruhledne-pouzdro-pro-iphone-12-12-pro/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.iphonemarket.cz/user/shop/orig/885_885-pruhledne-pouzdro-pro-iphone-12-12-pro.png?6a7f0d33",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "DronPro.cz": {
+   "stav": "špatný",
+   "proc": "5 z 5 obrázků nefunguje",
+   "vzorky": [
+    {
+     "url": "https://dronpro.cz/cerny-polep-na-vrchni-cast-dronu-dji-mini-4-pro-rc-2?utm_campaign=Heureka&utm_content=Cerny+polep+na+vrchni+cast+dronu+DJI+Mini+4+Pro+%2B+RC+2+1DJ5361&utm_medium=product&utm_source=heureka.cz&utm_term=5780&var=5780",
+     "img_url": "https://dronpro.cz/data/images/26133-cerny-polep-na-vrchni-cast-dronu-dji-mini-4-pro-rc-2.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "špatný",
+      "404"
+     ]
+    },
+    {
+     "url": "https://dronpro.cz/stabilizator-na-telefon-insta360-flow-2-ai-tracker-bundle-sedy?utm_campaign=Heureka&utm_content=Stabilizator+na+telefon+Insta360+Flow+2+AI+Tracker+Bundle+-+sedy+INST911&utm_medium=product&utm_source=heureka.cz&utm_term=7831&var=7831",
+     "img_url": "https://dronpro.cz/data/images/35030-insta360-flow-2-ai-tracker-bundle-seda-.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "špatný",
+      "404"
+     ]
+    },
+    {
+     "url": "https://dronpro.cz/tripod-dji-osmo-1-6-m?utm_campaign=Heureka&utm_content=Tripod+DJI+Osmo+-+1%2C6+m+11180&utm_medium=product&utm_source=heureka.cz&utm_term=7874&var=7874",
+     "img_url": "https://dronpro.cz/data/images/35258-dji-osmo-tripod-1.6m-.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "špatný",
+      "404"
+     ]
+    },
+    {
+     "url": "https://dronpro.cz/luminiscencni-samolepka-na-dron-dji-flip-svetle-zelena?utm_campaign=Heureka&utm_content=Luminiscencni+samolepka+na+dron+DJI+Flip+%28svetle+zelena%29+1DJFL30&utm_medium=product&utm_source=heureka.cz&utm_term=7315&var=7315",
+     "img_url": "https://dronpro.cz/data/images/32476-luminiscencni-samolepka-na-dron-dji-flip-svetle-zelena-.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "špatný",
+      "404"
+     ]
+    },
+    {
+     "url": "https://dronpro.cz/pu-pouzdro-pro-akcni-kameru-dji-osmo-action-6-cerne?utm_campaign=Heureka&utm_content=PU+pouzdro+pro+akcni+kameru+DJI+Osmo+Action+6+-+cerne+1DJ8279&utm_medium=product&utm_source=heureka.cz&utm_term=8803&var=8803",
+     "img_url": "https://dronpro.cz/data/images/38988-pu-pouzdro-pro-akcni-kameru-dji-osmo-action-6-cerne.jpeg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "špatný",
+      "404"
+     ]
+    }
+   ]
+  },
+  "Počítače24.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.pocitace24.cz/nove-monitory/monitor-dell-se2425hm/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.pocitace24.cz/user/shop/orig/72467_72467-snimek-obrazovky-2026-03-11-144048.png?6a3a2b15",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.pocitace24.cz/adaptery-k-notebookum/nabijecka-movano-90-w-asus/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.pocitace24.cz/user/shop/orig/42189_42189-nabijecka-movano-65-w-acer-pocitace24-cz.jpg?6a3a2a47",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.pocitace24.cz/dokovaci-stanice-lenovo/lenovo-thinkpad-universal-usb-c-dock-type-40ay-90w/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.pocitace24.cz/user/shop/orig/79307-8_lenovo-thinkpad-universal-usb-c-dock-type-40ay-s-napajecim-adapterem-90w-a-usb-c-kabelem.jpg?6b006aa4",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.pocitace24.cz/adaptery-k-notebookum/green-cell-nabijecka-pro-apple-macbook-magsafe-1-45-w/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.pocitace24.cz/user/shop/orig/42063_42063-green-cell-nabijecka-pro-apple-macbook-magsafe-1-45-w-pocitace24-cz.jpg?6a3a2a46",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.pocitace24.cz/podlozky-pod-mys/marvo-g35-herni-podlozka-pod-mys--barevna/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.pocitace24.cz/user/shop/orig/71081_71081-snimek-obrazovky-2026-02-02-150756.png?6a3a2b0b",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Smarty.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.smarty.cz/Figurka-Bandai-Banpresto-THE-IDOLM-STER-Gakuen-Lilja-Katsuragi-21-cm-4p242392",
+     "img_url": "https://doc.smarty.cz/pic/PHMI000K01-600-600.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.smarty.cz/Topps-Collector-Tin-FC-Bayern-Munchen-2026-27-4p295658",
+     "img_url": "https://doc.smarty.cz/pic/d_5c859122709e4fa4a85fa51f95a1e94c-600-600.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.smarty.cz/Apple-Beats-kryt-s-MagSafe-na-iPhone-17-vapencove-sedy-4p240416",
+     "img_url": "https://doc.smarty.cz/pic/5UNH000K01-600-600.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.smarty.cz/Figurka-Hasbro-Littest-Pet-Shop-Blind-Box-G7-5-Serie-nahodne-baleni-3ks-4p268508",
+     "img_url": "https://doc.smarty.cz/pic/d_cb409623d1624e2e898d088b6e657e09-600-600.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.smarty.cz/FIXED-Topic-Tab-pouzdro-se-stojankem-Samsung-Galaxy-Tab-S8-S9-S9-FE-S10-FE-cerne-4p115615",
+     "img_url": "https://doc.smarty.cz/pic/RCA8G00101-600-600.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "KKboty.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.kkboty.cz/anglictina-pro-nechapave--gail-brenner/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.kkboty.cz/user/shop/orig/39021_anglictina-pro-nechapave--gail-brenner.jpg?66fc7115",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kkboty.cz/barefoot-tenisky-be-lenka-stride-blue-white/?variantId=150373",
+     "img_url": "https://cdn.myshoptet.com/usr/www.kkboty.cz/user/shop/orig/28045_barefoot-tenisky-be-lenka-stride-blue-white.jpg?66204696",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kkboty.cz/damske-tenisky-jonap-jampi-flow-zihana-modra/?variantId=140723",
+     "img_url": "https://cdn.myshoptet.com/usr/www.kkboty.cz/user/shop/orig/26576-1_damske-tenisky-jonap-jampi-flow-zihana-modra.jpg?65e067f9",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kkboty.cz/baagl-sacek-sunset/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.kkboty.cz/user/shop/orig/27778_baagl-sacek-sunset.jpg?661d2e69",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kkboty.cz/anatomic-starter-a23-hnede/?variantId=280098",
+     "img_url": "https://cdn.myshoptet.com/usr/www.kkboty.cz/user/shop/orig/66948_barefoot-boty-anatomic-starter-a023.jpg?6a030cde",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Sportby.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.sportby.cz/salomon-aero-blaze-3-grvl-gtx-m-3/?variantId=331107",
+     "img_url": "https://cdn.myshoptet.com/usr/www.sportby.cz/user/shop/orig/139689_173339-5-salomon-aero-blaze-3-grvl-gtx-m.jpg?6afb3540",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sportby.cz/mckinley-ricky-ii/?variantId=75362",
+     "img_url": "https://cdn.myshoptet.com/usr/www.sportby.cz/user/shop/orig/25511_79724-mckinley-ricky-ii.png?6afb3508",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sportby.cz/hoka-dam--bezecka-obuv-w-challenger-atr-4/?variantId=226760",
+     "img_url": "https://cdn.myshoptet.com/usr/www.sportby.cz/user/shop/orig/79118-8_167378-8-hoka-challenger-7-w.jpg?6afb3539",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sportby.cz/spyder-m-bandit-full-zip-fleece-jacket/?variantId=147518",
+     "img_url": "https://cdn.myshoptet.com/usr/www.sportby.cz/user/shop/orig/47597_83519-spyder-m-bandit-full-zip-fleece-jacket.png?6afb350b",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sportby.cz/rossignol-w-zely/?variantId=213851",
+     "img_url": "https://cdn.myshoptet.com/usr/www.sportby.cz/user/shop/orig/74180-1_162809-newslater-smart.jpg?6afb3535",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Sport365.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.sport365.cz/craft-core-subz-ls-1911170-pansky-cyklodres-modra-301000-4276032/?v=4096693",
+     "img_url": "https://www.sport365.cz/pictures/products/craft-core-subz-ls-1911170-pansky-cyklodres-modra-301000-4276032-18349306.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sport365.cz/go-travel-penezenka-rfid-passport-slip-blueberry/",
+     "img_url": "https://www.sport365.cz/pictures/products/go-travel-penezenka-rfid-passport-slip-blueberry-18720848.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sport365.cz/merco-club-tn40g-tenisova-sit/?v=2620894",
+     "img_url": "https://www.sport365.cz/pictures/products/merco-club-tn40g-tenisova-sit-20488225.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sport365.cz/peggy-peg-peggy-tube-10l-vodni-vak-k-markyze/",
+     "img_url": "https://www.sport365.cz/pictures/products/peggy-peg-vodni-vak-k-markyze-peggy-tube-20505781.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.sport365.cz/hsh-funny-chess-rodinna-sada-vcetne-sachovych-hodin-s-bonusem/",
+     "img_url": "https://www.sport365.cz/pictures/products/hsh-funny-chess-rodinna-sada-vcetne-sachovych-hodin-s-bonusem-akcni-cena-20625123.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "GymBeam.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://gymbeam.cz/damske-bezesve-leginy-neo-black-gymbeam.html#118105",
+     "img_url": "https://gymbeam.cz/media/catalog/product/w/o/women-s-neo-seamless-leggings-black-gymbeam-3jpg.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://gymbeam.cz/sportovni-taska-sense-black-beastpink.html#94921",
+     "img_url": "https://gymbeam.cz/media/catalog/product/s/e/sense-duffle-bagblack-1-new.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://gymbeam.cz/damske-leginy-essence-black-gymbeam.html#102052",
+     "img_url": "https://gymbeam.cz/media/catalog/product/w/o/women_s_essence_leggings_black_-_gymbeam-1.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://gymbeam.cz/mucenka-pletni-gymbeam.html#81217",
+     "img_url": "https://gymbeam.cz/media/catalog/product/p/a/passion_flower_90_vegan_caps_gymbeam.png",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://gymbeam.cz/protein-fuenight-gymbeam.html#67708",
+     "img_url": "https://gymbeam.cz/media/catalog/product/f/u/fuenight_strawberry_2000_g_gymbeam.png",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "eyerim.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://eyerim.cz/miu-miu-mu56zs-5ak20i/",
+     "img_url": "https://static.eyerim.com/content/images/product/original/620245.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://eyerim.cz/uvex-skyryse-jr-2216/",
+     "img_url": "https://static.eyerim.com/content/images/product/original/427794.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://eyerim.cz/dsquared2-d20111-807/",
+     "img_url": "https://static.eyerim.com/content/images/product/original/730210.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://eyerim.cz/p-501135/",
+     "img_url": "https://static.eyerim.com/content/images/product/original/678517.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://eyerim.cz/karl-lagerfeld-kl6110-650/",
+     "img_url": "https://static.eyerim.com/content/images/product/original/730766.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Carneo.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.carneo.cz/platebni-prsteny/platebni-prsten-carneo-pay-ring-brushed--velikost-12/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.carneo.cz/user/shop/orig/1270_prsten-carneo-pay.jpg?68c0170d",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.carneo.cz/panske-chytre-hodinky/chytre-hodinky-carneo-adventure-hr--2-generace-cerne/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.carneo.cz/user/shop/orig/888_carneo-adventure-hr--2nd-gen-cerne.jpg?65706e68",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.carneo.cz/platebni-prsteny/platebni-prsten-carneo-pay-ring-leskly-bily--velikost-10/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.carneo.cz/user/shop/orig/1421_platebni-prsten-carneo-pay-ring-leskly-bily--velikost-10.jpg?6968dfdd",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.carneo.cz/platebni-prsteny/platebni-prsten-carneo-pay-ring-brushed--velikost-13/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.carneo.cz/user/shop/orig/1370_prsten-carneo-pay.jpg?6968c88f",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.carneo.cz/chytre-hodinky/smart-hodinky-carneo-rizzo-hr--chlapecke/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.carneo.cz/user/shop/orig/1573_carneo-rizzo-black-1.jpg?6b15620d",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Electronic-star.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.electronic-star.cz/pacemaker-x20-bezecky-pas-p-10026913.html",
+     "img_url": "https://res.cloudinary.com/chal-tec/image/upload/w_auto,f_auto,q_auto/bbg/10026913/Gallery/10026913_yy_0001_titel___01_Capital_Sports_Pacemaker_X20_Laufband",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.electronic-star.cz/ts-6-vozik-na-projektor-p-10035099.html",
+     "img_url": "https://res.cloudinary.com/chal-tec/image/upload/w_auto,f_auto,q_auto/bbg/10035099/Gallery/10035099_yy_0001_titel___",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.electronic-star.cz/par-5-pasmovych-hifi-stereo-reproduktoru-koda-d92f-3000-w-p-10004260.html",
+     "img_url": "https://res.cloudinary.com/chal-tec/image/upload/w_auto,f_auto,q_auto/bbg/10004260/Gallery/10004260_yy_0001_titel___title_heimkinolautsprecher_koda",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.electronic-star.cz/led-flower-15-zahradni-svitidlo-p-10021724.html",
+     "img_url": "https://res.cloudinary.com/chal-tec/image/upload/w_auto,f_auto,q_auto/bbg/10021724/Gallery/10021724_yy_0001_titel___oneConcept_Solar_Garden_light_RGB.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.electronic-star.cz/alley-profesionalni-beerpongove-micky-pingpongove-micky-40-mm-hladke-6-kusu-p-10038871.html",
+     "img_url": "https://res.cloudinary.com/chal-tec/image/upload/w_auto,f_auto,q_auto/bbg/10038871/Gallery/10038871_yy_0001_titel___",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Klarstein.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.klarstein.cz/wonderwall-art-smart-700w-60x120cm-obrazovy-infrapanel-abstraktni-p-10041363.html",
+     "img_url": "https://res.cloudinary.com/chal-tec/image/upload/w_auto,f_auto,q_auto/bbg/10041363/Gallery/10041363_yy_0001_titel___",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.klarstein.cz/wonderwall-infinite-580w-59-5x90cm-obrazov-infrapanel-les-p-10035172.html",
+     "img_url": "https://res.cloudinary.com/chal-tec/image/upload/w_auto,f_auto,q_auto/bbg/10035172/Gallery/10035172_yy_0001_titel___",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.klarstein.cz/duos-dvoustenna-sklenice-400-ml-p-10040381.html",
+     "img_url": "https://res.cloudinary.com/chal-tec/image/upload/w_auto,f_auto,q_auto/bbg/10040381/Gallery/10040381_yy_0001_titel___",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.klarstein.cz/lek-rondo-400-ml-p-10040441.html",
+     "img_url": "https://res.cloudinary.com/chal-tec/image/upload/w_auto,f_auto,q_auto/bbg/10040441/Gallery/10040441_yy_0001_titel___",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.klarstein.cz/lek-dvoust-nn-vysoce-kvalitn-borosilik-tov-sklo-400-ml-jedine-n-p-10040567.html",
+     "img_url": "https://res.cloudinary.com/chal-tec/image/upload/w_auto,f_auto,q_auto/bbg/10040567/Gallery/10040567_yy_0001_titel___",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "TonerPartner.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.tonerpartner.cz/b5560753-simple-cook-panev-30-cm-tefal-106141cz/",
+     "img_url": "https://www.tonerpartner.cz/userdata/products/1062/742004216-64f1684e2851e.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.tonerpartner.cz/marvo-reproduktory-sg-118-2-0-6w-cerne-regulace-hlasitosti-herni-150hz-20khz-rgb-podsviceni-151015cz/",
+     "img_url": "https://www.tonerpartner.cz/userdata/products/1511/qemwr118bu00-1562832524.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.tonerpartner.cz/arctic-p8-pwm-pst-co-case-fan-80mm-standard-pwm-case-fan-with-double-ball-bearing-technology-319939cz/",
+     "img_url": "https://www.tonerpartner.cz/userdata/products/3200/ah201064103-67923f3951d2f.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.tonerpartner.cz/produkt-pixio-mini-monsters-magneticka-stavebnice-154108cz/",
+     "img_url": "https://www.tonerpartner.cz/userdata/products/1542/1615521_0a-1a886352e8bfd91.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.tonerpartner.cz/3mk-ochranny-kryt-smoke-magcase-purple-pro-samsung-galaxy-s26-356775cz/",
+     "img_url": "https://www.tonerpartner.cz/userdata/products/3568/314049273-6a0c14bd3bb39.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Eppi.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.eppi.cz/sperk/stribrny-vykrojeny-privesek-s-liskou-maly-princ/47511",
+     "img_url": "https://img.eppi.cz/2231de4b-2cb1-40f1-7ae4-22180ef28b00/public",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.eppi.cz/sperk/zlate-nausnice-s-lab-grown-diamanty-lena/49202",
+     "img_url": "https://img.eppi.cz/1f04fbff-726e-4002-9ae7-5f765f800900/public",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.eppi.cz/sperk/stribrna-karma-sada-s-diamanty-lesley/41202",
+     "img_url": "https://img.eppi.cz/76050fdd-f791-4427-64c7-a76998be6600/public",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.eppi.cz/sperk/stribrny-prsten-s-diamantem-a-gravirem-dle-vasi-volby-lexis/50279",
+     "img_url": "https://img.eppi.cz/6887188f-4509-4140-3d68-2d4f02464c00/public",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.eppi.cz/sperk/stribrny-privesek-mic-s-gravirem-dle-vasi-volby-volleyball/46033",
+     "img_url": "https://img.eppi.cz/c9c611a4-6bbb-4643-7a86-e9f35e97a000/public",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Legenio.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.legenio.cz/lego-super-heroes-76226-spider-man-figurka/",
+     "img_url": "https://cdn.legenio.cz/images/0/660625322eb8ff9f/100/lego-super-heroes-76226-spider-man-figurka.jpg?hash=-2",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.legenio.cz/lego-jurassic-world-77985-dinosauri-fosilie-triceratops-p83539/",
+     "img_url": "https://cdn.legenio.cz/images/0/e96797f13fc1ac43/100/lego-jurassic-world-77985-dinosauri-fosilie-triceratops.jpg?hash=-2",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.legenio.cz/lego-gabby-s-dollhouse-11215-gabi-a-kocici-kamaradi-z-kostek-p81337/",
+     "img_url": "https://cdn.legenio.cz/images/0/5797dac10fc618dc/100/lego-gabby-s-dollhouse-11215-gabi-a-kocici-kamaradi-z-kostek.jpg?hash=-2",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.legenio.cz/k-pop-demon-hunters-termohrnek-s-brckem-a-uchem-920-ml-p85302/",
+     "img_url": "https://cdn.legenio.cz/images/0/00b8d9ceb3454f89/100/k-pop-demon-hunters-termohrnek-s-brckem-a-uchem-920-ml.jpg?hash=-2",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.legenio.cz/lego-super-mario-71382-hlavolam-s-piranovou-rostlinou-rozsirujici-set/",
+     "img_url": "https://cdn.legenio.cz/images/0/d9969d1cc92ca1f5/100/lego-super-mario-71382-hlavolam-s-piranovou-rostlinou-rozsirujici-set.jpg?hash=-2",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Knihy.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.knihy.cz/stan-pro-jednoho/",
+     "img_url": "https://images.knihy.cz/550x600/000/000/112/000000112779_0.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.knihy.cz/vanoce-11/",
+     "img_url": "https://images.knihy.cz/550x600/000/005/043/000005043633_0.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.knihy.cz/usite-si-maznacika/",
+     "img_url": "https://images.knihy.cz/550x600/000/000/099/000000099398_0.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.knihy.cz/temna-koruna/",
+     "img_url": "https://images.knihy.cz/550x600/000/005/054/000005054914_0.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.knihy.cz/jak-se-zije-u-wohllebenu/",
+     "img_url": "https://images.knihy.cz/550x600/000/001/001/000001001664_0.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "BeautyOnline.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.beautyonline.cz/pece-o-vlasy/pristroje-a-doplnky/zehlicky-na-vlasy/14331-l-b338evo-digitalni-zehlicka-na-vlasy-plum-flat-p.html",
+     "img_url": "https://data.italystyle.cz/104823/www/www.beautyonline.cz/products/15/14331/source/14331_B338_1-kopie-1650546038.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.beautyonline.cz/pece-o-vlasy/pristroje-a-doplnky/hrebeny-a-kartace/25742-ys-hs280-1-ys-hs280-s-clipper-pro-uhel-90st-bily-195-mm-p.html",
+     "img_url": "https://data.italystyle.cz/104823/www/www.beautyonline.cz/products/26/25742/source/25742_HS280_WEB-1781080148.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.beautyonline.cz/pece-o-vlasy/pristroje-a-doplnky/zehlicky-na-vlasy/25908-l-ug122p-zehlicka-na-vlasy-unica-pro-p.html",
+     "img_url": "https://data.italystyle.cz/104823/www/www.beautyonline.cz/products/26/25908/source/25908_Unica_WEB-1788852071.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.beautyonline.cz/pece-o-telo/telova-kosmetika/pripravky-na-opalovani/16734-ddp-253-ochranny-sun-stick-na-citlive-partie-spf50-8g-sun-p.html",
+     "img_url": "https://data.italystyle.cz/104823/www/www.beautyonline.cz/products/17/16734/source/16734_ddppro-sun_PF77201-1682337787.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.beautyonline.cz/pece-o-telo/pletova-kosmetika/pece-o-ocni-okoli/alissa-beaute/22016-pab-172-ra-zlaty-krem-okolo-oci-30-ml-radiance-p.html",
+     "img_url": "https://data.italystyle.cz/104823/www/www.beautyonline.cz/products/23/22016/source/22016_A172_GOLD_EYE_CREAM_flakon_sklo_30ml-ED-1713421108.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Najáda.games": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.najada.games/produkt/ultra-pro-trick-room-sleeves-65-pcs-BYGYIO/",
+     "img_url": "https://d1avvq5q4v8v8k.cloudfront.net/media/products/MMND1_large.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.najada.games/produkt/warhammer-40k-kill-team-dice-set-fellgor-ravagers-CTHK2B/",
+     "img_url": "https://d1avvq5q4v8v8k.cloudfront.net/media/products/M9552_large.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.najada.games/produkt/everdell-czech-G4NUDT/",
+     "img_url": "https://d1avvq5q4v8v8k.cloudfront.net/media/products/VYASM_large.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.najada.games/produkt/warhammer-the-horus-heresy-legiones-astartes-sicaran-battle-tank-WJ9OSO/",
+     "img_url": "https://d1avvq5q4v8v8k.cloudfront.net/media/products/DUVBI_large.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.najada.games/produkt/lorcana-wilds-unknown-uncommon-set-A34GWO/",
+     "img_url": "https://d1avvq5q4v8v8k.cloudfront.net/media/products/LKTZM_large.webp",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "TLAMAgames.com": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.tlamagames.com/deskove-hry/the-cousins--war--second-edition-en/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.tlamagames.com/user/shop/orig/79619-1_ssg-cw-en-1.jpg?669f61d0",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.tlamagames.com/deskove-hry/pampero--nature--en/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.tlamagames.com/user/shop/orig/101827_pampero--nature--en.png?68beea2d",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.tlamagames.com/deskove-hry/do-oblak/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.tlamagames.com/user/shop/orig/91822-3_mockup-vzor--3.jpg?67dc0260",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.tlamagames.com/deskove-hry/lord-of-the-rings-lcg-the-card-game-revised/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.tlamagames.com/user/shop/orig/41533_fantasy-flight-games-lord-of-the-rings-lcg-the-card-game-revised.jpg?61658c7e",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.tlamagames.com/deskove-hry/terarko/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.tlamagames.com/user/shop/orig/93850_terarko.png?680a15df",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Drátek.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://dratek.cz/zitra-doma.cz/176633-chladici-ventilator-pro-notebook.html",
+     "img_url": "https://dratek.cz/photos/produkty/f/176/176633.jpg?m=1713946702",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://dratek.cz/tv-ovladace.cz/233189-tv-drzak-13-42-cerny.html",
+     "img_url": "https://dratek.cz/photos/produkty/f/233/233189.jpg?m=1792057077",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://dratek.cz/arduino-platforma/1567-ekg-monitoring-srdecni-frekvence-ad8232-vcetne-prislusenstvi.html",
+     "img_url": "https://dratek.cz/photos/produkty/f/1/1567.jpg?m=1502871451",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://dratek.cz/zitra-doma.cz/179406-rychlonabijecka-20w-usb-c.html",
+     "img_url": "https://dratek.cz/photos/produkty/f/179/179406.jpg?m=1736411109",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://dratek.cz/arduino-platforma/229071-wifi-senzor-hladiny-kapaliny-monitor-tuya-smart-life.html",
+     "img_url": "https://dratek.cz/photos/produkty/f/229/229071.jpg?m=1794818373",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "OutdoorMarket.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.outdoormarket.cz/panske-cyklisticke-kalhoty-2/sensor-cyklo-helium-lite-panske-kalhoty-kratke-volne-seda-velikost--xl/?variantId=1727658",
+     "img_url": "https://cdn.myshoptet.com/usr/www.outdoormarket.cz/user/shop/orig/511349_sensor-cyklo-helium-lite-panske-kalhoty-kratke-volne-seda.jpg?6904808d",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.outdoormarket.cz/outdoorove-lahve/nalgene-32oz-wm-glow-glow-w-black-crystals/?variantId=5712050",
+     "img_url": "https://cdn.myshoptet.com/usr/www.outdoormarket.cz/user/shop/orig/1192460_nalgene-32oz-wm-glow-glow-wblack-crystals.jpg?6915d3f1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.outdoormarket.cz/panske-mikiny/lasting-panska-merino-mikina-therm-6262-zelena/?variantId=5638247",
+     "img_url": "https://cdn.myshoptet.com/usr/www.outdoormarket.cz/user/shop/orig/1166051_lasting-panska-merino-mikina-therm-zelena--velikost-l.jpg?6904808d",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.outdoormarket.cz/pristresky-3/warmpeace-plachta-shelter-nugget-gold/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.outdoormarket.cz/user/shop/orig/817635-10_warmpeace-plachta-shelter-nugget-gold-01.jpg?6904808d",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.outdoormarket.cz/panske-cepice/craft-nordic-training-merino-logo-cerna/?variantId=6054718",
+     "img_url": "https://cdn.myshoptet.com/usr/www.outdoormarket.cz/user/shop/orig/1307071_craft-nordic-training-merino-logo-cerna--velikost-s-m-.jpg?6af6fbec",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "OK-Hračky.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.ok-hracky.cz/cayro-858-equilibry-ean8422878808588-skup1.php",
+     "img_url": "https://www.ok-hracky.cz/pic_zbozi/p92-858-eeeqq_-1_-1_341429.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.ok-hracky.cz/ravensburger-prasatko-peppa-35-dilku-ean4005555041856-skup1.php",
+     "img_url": "https://www.ok-hracky.cz/pic_zbozi/2412004185.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.ok-hracky.cz/maisto-motocykl-harley-davidson-2006-fxdbi-dyna-street-bob-1-12-ean090159323259-skup1.php",
+     "img_url": "https://www.ok-hracky.cz/pic_zbozi/ol_101232320-32325.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.ok-hracky.cz/schleich-13887-hrebec-lipicana-ean4055744029431-skup1.php",
+     "img_url": "https://www.ok-hracky.cz/pic_zbozi/4055744029431.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.ok-hracky.cz/maisto-2015-jeep-wrangler-unlimited-metal-oranzova-1-24-ean090159312680-skup1.php",
+     "img_url": "https://www.ok-hracky.cz/pic_zbozi/ol_101231268o.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "C-store.cz": {
+   "stav": "nelze",
+   "proc": "web nejde z kontroly ověřit (ochrana proti robotům)",
+   "vzorky": [
+    {
+     "url": "https://www.c-store.cz/w-triko-craft-flow-hz-ls8",
+     "img_url": "https://www.c-store.cz/fotky38463/fotos/1916681-214200_F.jpeg",
+     "page": [
+      "chyba",
+      "URLError"
+     ],
+     "img": [
+      "chyba",
+      "URLError"
+     ]
+    },
+    {
+     "url": "https://www.c-store.cz/triko-isadore-150-merino41",
+     "img_url": "https://www.c-store.cz/fotky38463/fotos/feed_images/_vyr_1943814_merino-sleeveless-baselayer-black-23-106208-w1170-h780-crop-flags1-v2-compressed-95.jpg",
+     "page": [
+      "chyba",
+      "URLError"
+     ],
+     "img": [
+      "chyba",
+      "URLError"
+     ]
+    },
+    {
+     "url": "https://www.c-store.cz/stevens-taniwha-27-5-midnight-blue-red-14",
+     "img_url": "https://b2b.schindler.cz/upload/photo/554233/stevens-taniwha-27-5-midnight-blue-red_2_o.jpg?v=253859",
+     "page": [
+      "chyba",
+      "URLError"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.c-store.cz/celovka-silva-free-runner-1101",
+     "img_url": "https://www.c-store.cz/fotky38463/fotos/_vyr_1964216_celovka-silva-free-runner-1100-cerna.png",
+     "page": [
+      "chyba",
+      "URLError"
+     ],
+     "img": [
+      "chyba",
+      "URLError"
+     ]
+    },
+    {
+     "url": "https://www.c-store.cz/w-kalhoty-hagloefs-l-i-m-fuse32",
+     "img_url": "https://www.c-store.cz/fotky38463/fotos/607641-5ye_f.jpg",
+     "page": [
+      "chyba",
+      "URLError"
+     ],
+     "img": [
+      "chyba",
+      "URLError"
+     ]
+    }
+   ]
+  },
+  "Pompo.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://pompo.cz/divne-udoli_z162102/",
+     "img_url": "https://data.pompo.cz/data/tmp/102/9/274799_102.jpg?1697054233_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://pompo.cz/les-ztracenych-srdci_z226356/",
+     "img_url": "https://data.pompo.cz/data/tmp/102/3/507213_102.jpg?1773940837_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://pompo.cz/normalni-daniela-4-clanky-komentare-a-vystoupeni-nezavisle-senatorky-daniely-kovarove-behem-jejih_z274645/",
+     "img_url": "https://data.pompo.cz/data/tmp/102/3/548963_102.jpg?1788355755_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://pompo.cz/do-zbrane-obcane-bitvy-a-osudy-valecniku-x-1789-1794-francouzska-revoluce-1_z178030/",
+     "img_url": "https://data.pompo.cz/data/tmp/102/8/301428_102.jpg?1706570707_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://pompo.cz/musela-jsem-zemrit-ma-cesta-od-nemoci-k-opravdovemu-uzdraveni_z162882/",
+     "img_url": "https://data.pompo.cz/data/tmp/102/6/275186_102.jpg?1697054300_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "KrásnéVůně.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.krasnevune.cz/uniq-sinful/?variantId=28027",
+     "img_url": "https://www.krasnevune.cz/user/shop/orig/21001-1_uniq-parf-voda-pro-zeny-30ml--4.png?6afdae81",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.krasnevune.cz/natur-planet-odlicovaci-levandulovy-olej/?variantId=20861",
+     "img_url": "https://www.krasnevune.cz/user/shop/orig/15650-1_np088-natur-planet-cleansing-oil-lavender-150-ml.png?6ac5cbe6",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.krasnevune.cz/saphir-spectrum-parfemovana-voda-pro-muze-inspirovana-paco-rabanne-phantom/?variantId=11820",
+     "img_url": "https://www.krasnevune.cz/user/shop/orig/8988-4_spectrum-man-200-ml.jpg?6ac5cbe6",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.krasnevune.cz/saphir-woman-of-legend/?variantId=19801",
+     "img_url": "https://www.krasnevune.cz/user/shop/orig/14872_woman-of-legend-200ml.png?6ac5cbe6",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.krasnevune.cz/saphir-oceanyc-woman-parfemovana-voda-pro-zeny-inspirovana-ralph-lauren-woman/?variantId=3329",
+     "img_url": "https://www.krasnevune.cz/user/shop/orig/141-3_saphir-oceanyc-woman-50-ml.jpg?6ac5cbe6",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Kocosbeauty.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.kocosbeauty.cz/kremy/medi-peel-peptide-9-mela-stick-vyzivujici-tycinka-s-peptidy-a-vitaminem-c/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.kocosbeauty.cz/user/shop/orig/4236_medi-peel-peptide-9-mela-stick---vyzivujici-tycinka-s-peptidy-a-vitaminem-c.png?6abe5723",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kocosbeauty.cz/sera/beauty-of-joseon-repair-serum-ginseng-snail-mucin-revitalizacni-a-hydratacni-serum/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.kocosbeauty.cz/user/shop/orig/2281_beauty-of-joseon-repair-serum-ginseng-snail-mucin---revitalizacni-a-hydratacni-serum.png?6abe6dac",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kocosbeauty.cz/tonery/mary-may-vegan-cica-tea-tree-aha-pha-blemish-toner-vegan-toner-pro-problematickou-a-mastnou-plet/?variantId=5631",
+     "img_url": "https://cdn.myshoptet.com/usr/www.kocosbeauty.cz/user/shop/orig/3324-4_241-8559c8d7-ea37-4269-9c38-a9bc72a4a81b.jpg?6abe5723",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kocosbeauty.cz/kremy/purito-seoul-mighty-bamboo-panthenol-cream-obnovujici-krem-s-panthenolem/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.kocosbeauty.cz/user/shop/orig/9460_purito-seoul-mighty-bamboo-panthenol-cream---obnovujici-krem-s-panthenolem.png?6abf237c",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kocosbeauty.cz/tonery/dr--althea-anastatica-skin-conditioning-toner-vysoce-hydratacni-pletove-tonikum/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.kocosbeauty.cz/user/shop/orig/7159_dr--althea-anastatica-skin-conditioning-toner---vysoce-hydratacni-pletove-tonikum.png?6abed60a",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Spartoo.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.spartoo.cz/Columbia-FAST-TREK-II-FULL-ZIP-FLEECE-x30187896.php?track_id=ehub&sx=H&size_id=285&fcsize=1&taille=EU XL",
+     "img_url": "https://photos6.spartoo.cz/photos/301/30187896/30187896_1200_A.jpg",
+     "page": [
+      "chyba",
+      "InvalidURL"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.spartoo.cz/adidas-BREAKNET-SLEEK-SUEDE-x27854658.php?track_id=ehub&sx=F&size_id=58&fcsize=1&taille=40 2/3",
+     "img_url": "https://photos6.spartoo.cz/photos/278/27854658/27854658_1200_A.jpg",
+     "page": [
+      "chyba",
+      "InvalidURL"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.spartoo.cz/Vans-MTE-Hillgate-AOP-Cropped-Puffer-x30154108.php?track_id=ehub&sx=F&size_id=282&fcsize=1&taille=EU S",
+     "img_url": "https://photos6.spartoo.cz/photos/301/30154108/30154108_1200_A.jpg",
+     "page": [
+      "chyba",
+      "InvalidURL"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.spartoo.cz/Tommy-Hilfiger-T3X5341301355999999-x31793278.php?track_id=ehub&sx=F&size_id=3&fcsize=1&taille=38",
+     "img_url": "https://photos6.spartoo.cz/photos/317/31793278/31793278_1200_A.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.spartoo.cz/Calvin-Klein-Jeans-BRALETTE-LV00Q61100-x32138921.php?track_id=ehub&sx=F&size_id=284&fcsize=1&taille=EU L",
+     "img_url": "https://photos6.spartoo.cz/photos/321/32138921/32138921_1200_A.jpg",
+     "page": [
+      "chyba",
+      "InvalidURL"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "MinisterstvoHraček.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.ministerstvohracek.cz/stolni-kulecnik-pro-deti-35--23-5-cm-s-2-tagy-a-16-koulemi-mt2193/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.ministerstvohracek.cz/user/shop/orig/273378-1_stolni-kulecnik-pro-deti-35--23-5-cm-s-2-tagy-a-16-koulemi-mt2193---2.jpg?6b08252a",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.ministerstvohracek.cz/trumpetka-na-kolo-disney-frozen/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.ministerstvohracek.cz/user/shop/orig/171778-1_frozentrumpetka--2.jpg?60957902",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.ministerstvohracek.cz/opici-balancni-vaha---logicka-hra-se-48-opickami-pro-1-2-hrace-mt2220/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.ministerstvohracek.cz/user/shop/orig/273321-2_opici-balancni-vaha---logicka-hra-se-48-opickami-pro-1-2-hrace-mt2220---3.jpg?6b0826bc",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.ministerstvohracek.cz/herni-stul-vzdusny-hokej/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.ministerstvohracek.cz/user/shop/orig/256296_mt1142.jpg?69068f32",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.ministerstvohracek.cz/velke-oboustranne-puzzle-vesmir-40-dilku-48--76-cm-mt2038/",
+     "img_url": "https://cdn.myshoptet.com/usr/www.ministerstvohracek.cz/user/shop/orig/261840-10_mt2038--6.jpg?6b135950",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Kabea.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.kabea.cz/cs/damske-penezenky/kozena-dokladovka-cervena---bellugio-makai",
+     "img_url": "https://www.kabea.cz/website/var/assets/import-demix/awr-b-65/272353-kozene-pouzdro-na-doklady-mirca-cervena.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kabea.cz/cs/damske-crossbody-kabelky/damska-crossbody-kabelka-svetle-seda---delami-little-sofia",
+     "img_url": "https://www.kabea.cz/website/var/assets/import-demix/d6099/532365-modni-damska-crossbody-kabelka-delami-little-sofia-svetle-seda.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kabea.cz/cs/damske-cestovni-zavazadla/cestovni-taska-cervena---maxfly-lora-new",
+     "img_url": "https://www.kabea.cz/website/var/assets/import-demix/529420-cestovni-damska-kozenkova-taska-gita-new-cervena.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kabea.cz/cs/panske-penezenky/panska-kozena-penezenka-hneda---diviley-steig-lev",
+     "img_url": "https://www.kabea.cz/website/var/assets/import-demix/0033-hu/496955-panska-kozena-penezenka-zverokruh-lev---daimon-hneda.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.kabea.cz/cs/damske-kozene-kabelky/damska-kozena-kabelka-do-ruky-cerna---delami-marilyn",
+     "img_url": "https://www.kabea.cz/website/var/assets/import-demix/mf-5721-d28/279191-stylova-kozena-kabelka-do-ruky-jessie-cerna.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Meatfly.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.meatfly.cz/zabky-roxy-portofino-j-sndl-buf_z62128/#60590",
+     "img_url": "https://www.meatfly.cz/data/tmp/0/9/79789_0.jpg?_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.meatfly.cz/ksiltovka-rip-curl-tepan-2-0-flexfit-grey_z134645/#141238",
+     "img_url": "https://www.meatfly.cz/data/tmp/0/3/167193_0.jpg?_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.meatfly.cz/panske-zabky-rip-curl-oxford-black-tan_z130016/#127827",
+     "img_url": "https://www.meatfly.cz/data/tmp/0/5/148405_0.jpg?_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.meatfly.cz/batoh-meatfly-manny-black_z131172/#130779",
+     "img_url": "https://www.meatfly.cz/data/tmp/0/0/151290_0.jpg?_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.meatfly.cz/panske-rukavice-meatfly-maiden-morph-black_z131535/#131630",
+     "img_url": "https://www.meatfly.cz/data/tmp/0/0/152820_0.jpg?_1",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Vivantis.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.vivantis.cz/hodinky/guess-jada-gw0936l2.html?d=72243",
+     "img_url": "https://img.vivantiscdn.net/photos/h/_orig/GU/guess-gw0936l2_15044552045023.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.vivantis.cz/hodinky/casio-g-shock-gm-s2110-2aer-619-1.html?d=72243",
+     "img_url": "https://img.vivantiscdn.net/photos/h/_orig/CA/casio-g-shock-classic-gm-s2110-2aer-619_14977216083741.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.vivantis.cz/sperky/rosefield-nadcasove-ocelove-nausnice-s-krystaly-pave-jepss-j1229.html?d=72243",
+     "img_url": "https://img.vivantiscdn.net/photos/s/_orig/RF/rosefield-nadcasove-ocelove-nausnice-s-krystaly-pave-jepss-j1229_15014689065551.png",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.vivantis.cz/hodinky/tommy-hilfiger-clark-automatic-1792290.html?d=72243",
+     "img_url": "https://img.vivantiscdn.net/photos/h/_orig/TH/tommy-hilfiger-1792290_15047149083428.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.vivantis.cz/sperky/swarovski-trpytive-nausnice-pro-zeny-narozene-v-rijnu-birthstone-5661960.html?d=72243",
+     "img_url": "https://img.vivantiscdn.net/photos/s/_orig/SI/swarovski-trpytive-nausnice-pro-zeny-narozene-v-dubnu-birthstone-5661957_14968867114440.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Answear.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://answear.cz/p/kozene-sandaly-geox-d-xand-2s-damske-zlata-barva-d65paa02243c8155-1704763?channable=00249d66726f6e74656e645f696400505059322d4f42443159535f474c449f&utm_campaign=&utm_content=&utm_source=CJ&utm_medium=affiliate&utm_term=&ref=Channable",
+     "img_url": "https://img2.ans-media.com/i/855x1290/SS26-OBD1YS-GLD_F1.webp?v=1771344099",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://answear.cz/p/marc-opolo-kosile-damska-bavlnena-modra-hladka-5000013390-1762544?channable=07af4c66726f6e74656e645f696400505059322d4b444430444d5f35355858&utm_campaign=&utm_content=&utm_source=CJ&utm_medium=affiliate&utm_term=&ref=Channable",
+     "img_url": "https://img2.ans-media.com/i/855x1290/SS26-KDD0DM-55X_F1.avif?v=1776077933",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://answear.cz/p/emporio-armani-underwear-lounge-tricko-s-dlouhym-rukavem-damske-s-lyocellem-hnede-ew002039-af25579-1907526?channable=07af4c66726f6e74656e645f696400394259322d4255445a4b575f3839589a&utm_campaign=&utm_content=&utm_source=CJ&utm_medium=affiliate&utm_term=&ref=Channable",
+     "img_url": "https://img2.ans-media.com/i/855x1290/AW26-BUDZKW-89X_F1.avif?v=1791564758",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://answear.cz/p/boss-batoh-pansky-devan-n-rollbackpack-cerny-50578742-1940512?channable=07af4c66726f6e74656e645f696400505059312d504b4d30304d5f39395861&utm_campaign=&utm_content=&utm_source=CJ&utm_medium=affiliate&utm_term=&ref=Channable",
+     "img_url": "https://img2.ans-media.com/i/855x1290/SS27-PKM00M-99X_F1.avif?v=1795603973",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://answear.cz/p/plavkove-kalhotky-lauren-ralph-lauren-cervena-barva-20601049-1701074?channable=07af4c66726f6e74656e645f696400505059322d424944304d375f33335876&utm_campaign=&utm_content=&utm_source=CJ&utm_medium=affiliate&utm_term=&ref=Channable",
+     "img_url": "https://img2.ans-media.com/i/855x1290/SS26-BID0M7-33X_F1.avif?v=1768829198",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Husky": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.huskycz.cz/the-transit-fliptop-mug-blue-sky",
+     "img_url": "https://www.huskycz.cz/temp/img/66/04/09/10-13063-0052-1-w1600-h1600-6604095df9730e45f1cfa2a87fea3227.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.huskycz.cz/dalu-m-s23-s-black",
+     "img_url": "https://www.huskycz.cz/temp/img/03/17/1f/DALU-M-BLACK-w1600-h1600-03171f6e4ee3bbc894be3924c62ab685.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.huskycz.cz/compact-burgundy",
+     "img_url": "https://www.huskycz.cz/temp/img/49/1f/97/TICKET-TO-THE-MOON-TMC34-STUDIO-3-w1600-h1600-491f97749f87cda11e16b63928b53496.png",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.huskycz.cz/pedroclightptx-eu-47-black-alloy",
+     "img_url": "https://www.huskycz.cz/temp/img/79/2d/f8/00-0000061489-0951-00-4-w1600-h1600-792df8cd33b266c656b6304b481724da.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.huskycz.cz/bizon-4-plus-new-light-brown",
+     "img_url": "https://www.huskycz.cz/temp/img/dd/b9/e3/bizon3-plus-crocery-bezprutu-04-02-w1600-h1600-ddb9e383d3c165ff823804b9be178a6b.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Metalshop.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.metal-shop.hu/p/135099-noi-overall-killstar-scarlet-rising-fekete-ksra008090/?var=364558",
+     "img_url": "https://www.metal-shop.hu/images/produkty/original/scarlet-rising000.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.metal-shop.hu/p/150088-kezitaska-taska-killstar-kihilist-obsidienne-fekete-ksra014948/",
+     "img_url": "https://www.metal-shop.hu/images/produkty/original/KIHILIST_OBSIDIENNE_BAG_C000.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.metal-shop.hu/p/141395-gyerek-hatizsak-trivium-shogun-smtrivsho/",
+     "img_url": "https://www.metal-shop.hu/images/produkty/original/awww_006.JPG",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.metal-shop.hu/p/146584-dead-kennedys-penztarca-california-uber-alles-wadkcua/",
+     "img_url": "https://www.metal-shop.hu/images/produkty/original/atf065.JPG",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.metal-shop.hu/p/136788-ferfi-dzseki-iron-maiden-m65-brandit-61058-fekete/?var=369077",
+     "img_url": "https://www.metal-shop.hu/images/produkty/original/61058_11002_w_001_new.jpg",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "eObuv.cz": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://eobuv.cz/p/polobotky-guess-jeans-eo-fox-02-mi08-tmave-hneda-5907964617426?utm_source=supdrop&utm_medium=referral&utm_campaign=sup",
+     "img_url": "https://img.eobuwie.cloud/eob_product_1800w_1800h(1/6/d/d/16dd2e5d674a80a8f9774f21e5b56533dc6372b5_20_5907964617570_KZ_M.jpg,jpg)/polobotky-guess-jeans-eo-fox-02-mi08-tmave-hneda-5907964617426.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://eobuv.cz/p/kotnikova-obuv-timberland-euro-hiker-tb0a2pusen11-svetle-hneda-0000306362666?utm_source=supdrop&utm_medium=referral&utm_campaign=sup",
+     "img_url": "https://img.eobuwie.cloud/eob_product_1800w_1800h(9/2/f/c/92fc437913f31cb867f3efb137bfdaea3148373c_21_0198269765652.jpg,jpg)/kotnikova-obuv-timberland-euro-hiker-tb0a2pusen11-svetle-hneda-0000306362666.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://eobuv.cz/p/sneakersy-adidas-originals-samba-og-ji3185-bezova-0000306383647?utm_source=supdrop&utm_medium=referral&utm_campaign=sup",
+     "img_url": "https://img.eobuwie.cloud/eob_product_1800w_1800h(3/2/d/1/32d1002882801246e87ac4af0f349b736655799b_21_4067888246933.jpg,jpg)/sneakersy-adidas-originals-samba-og-ji3185-bezova-0000306383647.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://eobuv.cz/p/nazouvaky-versace-jeans-couture-78va3s70-ruzova-0000304946998?utm_source=supdrop&utm_medium=referral&utm_campaign=sup",
+     "img_url": "https://img.eobuwie.cloud/eob_product_1800w_1800h(c/6/1/6/c616912f988be4215d73ce6132855b4bfd2828ba_20_8052029015222.jpg,jpg)/nazouvaky-versace-jeans-couture-78va3s70-ruzova-0000304946998.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://eobuv.cz/p/sneakersy-lacoste-linecourt-51sma0095-bila-0000305976628?utm_source=supdrop&utm_medium=referral&utm_campaign=sup",
+     "img_url": "https://img.eobuwie.cloud/eob_product_1800w_1800h(3/8/b/2/38b2c2f7af2fef4fb8f3f64af84c40307d2c77a3_20_5059862776320.jpg,jpg)/sneakersy-lacoste-linecourt-51sma0095-bila-0000305976628.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Myprotein": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://www.myprotein.cz/p/sports-clothing/mp-move-club-bezecke-kotnikove-ponozky-2-kusy-vybledla-chrpove-modra-bila/17749511/?switchcurrency=CZK&shippingcountry=CZ&variation=17749579&utm_source=supdrop&utm_medium=referral&utm_campaign=sup",
+     "img_url": "https://s4.thcdn.com/productimg/1600/1600/17749511-2085388922592289.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.myprotein.cz/p/sports-clothing/mp-damske-tempo-kontrastni-tilko-s-raminky-a-racer-zady-poustni-prach/17604481/?switchcurrency=CZK&shippingcountry=CZ&variation=17604611&utm_source=supdrop&utm_medium=referral&utm_campaign=sup",
+     "img_url": "https://s4.thcdn.com/productimg/1600/1600/17604481-4575341709098311.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.myprotein.cz/p/sports-clothing/mp-damska-lifestyle-mikina-se-zipem-prana-cerna/16919954/?switchcurrency=CZK&shippingcountry=CZ&variation=16920322&utm_source=supdrop&utm_medium=referral&utm_campaign=sup",
+     "img_url": "https://s4.thcdn.com/productimg/1600/1600/16919954-2835286488452062.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.myprotein.cz/p/sports-nutrition/impact-whey-protein/10530943/?switchcurrency=CZK&shippingcountry=CZ&variation=17712140&utm_source=supdrop&utm_medium=referral&utm_campaign=sup",
+     "img_url": "https://s4.thcdn.com/productimg/1600/1600/17712140-2025336569774950.png",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://www.myprotein.cz/p/sports-clothing/mp-panske-rest-day-oversized-teplaky-tempest-blue/17733945/?switchcurrency=CZK&shippingcountry=CZ&variation=17734077&utm_source=supdrop&utm_medium=referral&utm_campaign=sup",
+     "img_url": "https://s4.thcdn.com/productimg/1600/1600/17733945-5785381421822015.jpg",
+     "page": [
+      "ok",
+      ""
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  },
+  "Allegro": {
+   "stav": "ok",
+   "proc": "",
+   "vzorky": [
+    {
+     "url": "https://allegro.cz/nabidka/damska-hybridni-bunda-marmot-zelena-xs-14013469963",
+     "img_url": "https://a.allegroimg.com/original/11a8ae/1318105740af80e85547457b42e6",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://allegro.cz/nabidka/panska-nepromokava-bunda-rab-kinetic-2-0-ascent-seda-18655285749",
+     "img_url": "https://a.allegroimg.com/original/11efe8/9298250a4214beecd12130a34661",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://allegro.cz/nabidka/panske-boty-puma-slipstream-june-ambrose-warm-white-verdant-green-44-eu-17767109273",
+     "img_url": "https://a.allegroimg.com/original/1180ca/4917f9a64cb4943f1947f85d706a",
+     "page": [
+      "nelze",
+      "403"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://allegro.cz/nabidka/panske-bezecke-boty-la-sportiva-prodigio-2-19040085224",
+     "img_url": "https://a.allegroimg.com/original/11327e/c4ded23c4525a9aa76ff9e4f3ea2",
+     "page": [
+      "chyba",
+      "TimeoutError"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    },
+    {
+     "url": "https://allegro.cz/nabidka/damska-obuv-rieker-w1100-80-weiss-39-17122302130",
+     "img_url": "https://a.allegroimg.com/original/116bca/b503f3b44581a08bfc26f77abb16",
+     "page": [
+      "chyba",
+      "TimeoutError"
+     ],
+     "img": [
+      "ok",
+      ""
+     ]
+    }
+   ]
+  }
+ }
+}
